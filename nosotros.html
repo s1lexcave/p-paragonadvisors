@@ -1,14 +1,14 @@
 <!doctype html>
 <!--
-  Paragon Advisors — page Quiénes somos
-  Contenu extrait uniquement du site www.paragonadvisors.cl/nosotros/
-  Pas de constellation/équipe (aucune photo réelle publiée sur le site).
+  Paragon Advisors — page Nosotros / Quiénes somos
+  Contenu extrait uniquement du site www.paragonadvisors.cl
+  - 6 photos réelles des socios publiées → constellation + grille activées
 -->
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Paragon Advisors — especialistas en inversiones para familias de alto patrimonio, fundaciones, family offices y endowments.">
+  <meta name="description" content="Paragon Advisors — especialistas en inversiones para familias de alto patrimonio, fundaciones, family offices y endowments. Misión, visión, valores y equipo.">
   <meta name="theme-color" content="#F7F7F4">
   <title>Paragon Advisors — Quiénes somos</title>
   <link rel="icon" href="assets/logo.png" type="image/png">
@@ -41,22 +41,34 @@
 
 <main id="main">
 
-  <!-- Hero page -->
+  <!-- Hero + constellation (photos réelles des socios) -->
   <section class="hero hero--page">
     <div class="container">
-      <div class="hero-inner">
-        <p class="eyebrow">Quiénes somos</p>
-        <h1>Nuestra Misión,<br><span class="accent">nuestra identidad.</span></h1>
-        <p class="lede">Somos especialistas en inversiones con amplia experiencia en el mercado de valores, local e internacional, diseñando estrategias de inversión para Familias de alto patrimonio, Fundaciones, Family Offices y Endowments.</p>
-        <div class="hero-meta">
-          <span>Santiago, Chile</span>
-          <span>Más de 20 años</span>
+      <div class="hero-inner hero--split">
+        <div>
+          <p class="eyebrow">Quiénes somos</p>
+          <h1>Especialistas en inversiones,<br><span class="accent">nuestra identidad</span>.</h1>
+          <p class="lede">Somos especialistas en inversiones con amplia experiencia en el mercado de valores, local e internacional, diseñando estrategias de inversión para Familias de alto patrimonio, Fundaciones, Family Offices y Endowments.</p>
+          <div class="hero-meta">
+            <span>Santiago, Chile</span>
+            <span>Más de 20 años</span>
+          </div>
+        </div>
+        <!-- 6 membres, équipe courte ≤5 → constellation--row -->
+        <div class="constellation constellation--row" aria-label="Equipo de Paragon Advisors">
+          <svg class="constellation-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M 15 50 L 38 50 L 62 50 L 85 50"/>
+          </svg>
+          <img class="c-star" src="assets/team/alberto-bezanilla.jpg" alt="Alberto Bezanilla D." title="Alberto Bezanilla D." loading="lazy" width="52" height="52" style="--x:15%;--y:50%;--s:52px">
+          <img class="c-star" src="assets/team/andres-bucher.jpg" alt="Andrés Bucher C." title="Andrés Bucher C." loading="lazy" width="52" height="52" style="--x:38%;--y:50%;--s:52px">
+          <img class="c-star" src="assets/team/santiago-crichton.jpg" alt="Santiago Crichton S." title="Santiago Crichton S." loading="lazy" width="52" height="52" style="--x:62%;--y:50%;--s:52px">
+          <img class="c-star" src="assets/team/cristian-schulin.jpg" alt="Cristián Schulin-Zeuthen P." title="Cristián Schulin-Zeuthen P." loading="lazy" width="52" height="52" style="--x:85%;--y:50%;--s:52px">
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Misión -->
+  <!-- Misión / Visión -->
   <section class="section">
     <div class="container split">
       <div class="reveal">
@@ -99,18 +111,20 @@
     </div>
   </section>
 
-  <!-- Socios -->
+  <!-- Socios (grille complète en grayscale) -->
   <section class="section">
     <div class="container">
       <div class="sec-head">
         <p class="eyebrow">Nuestro equipo</p>
         <h2>Los socios de <span class="accent">Paragon Advisors</span>.</h2>
-        <p>Los siguientes socios lideran nuestras áreas de especialización.</p>
       </div>
-      <div class="rows">
-        <div class="row"><h3>Administración de patrimonios</h3><span>Family Office</span></div>
-        <div class="row"><h3>Estrategia e inversiones</h3><span>Pablo Valero P.</span></div>
-        <div class="row"><h3>Legal y tributaria</h3><span>Área Legal</span></div>
+      <div class="team-photo">
+        <figure class="reveal"><img src="assets/team/alberto-bezanilla.jpg" alt="Alberto Bezanilla D." loading="lazy"><figcaption><h3>Alberto Bezanilla D.</h3><p>Socio | Asesoría Family Office</p></figcaption></figure>
+        <figure class="reveal"><img src="assets/team/andres-bucher.jpg" alt="Andrés Bucher C." loading="lazy"><figcaption><h3>Andrés Bucher C.</h3><p>Socio | Asesoría Family Office</p></figcaption></figure>
+        <figure class="reveal"><img src="assets/team/santiago-crichton.jpg" alt="Santiago Crichton S." loading="lazy"><figcaption><h3>Santiago Crichton S.</h3><p>Socio | Asesoría Family Office</p></figcaption></figure>
+        <figure class="reveal"><img src="assets/team/cristian-schulin.jpg" alt="Cristián Schulin-Zeuthen P." loading="lazy"><figcaption><h3>Cristián Schulin-Zeuthen P.</h3><p>Socio | Asesoría Family Office</p></figcaption></figure>
+        <figure class="reveal"><img src="assets/team/bernardita-tondreau.jpg" alt="Bernardita Tondreau C." loading="lazy"><figcaption><h3>Bernardita Tondreau C.</h3><p>Socio I Asesoría Family Office</p></figcaption></figure>
+        <figure class="reveal"><img src="assets/team/pablo-valero.jpg" alt="Pablo Valero P." loading="lazy"><figcaption><h3>Pablo Valero P.</h3><p>Socio | Estrategia e Inversiones</p></figcaption></figure>
       </div>
     </div>
   </section>
